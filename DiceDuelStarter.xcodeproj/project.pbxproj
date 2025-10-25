@@ -6,17 +6,24 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		E885638D2EAC4DD80062315A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E88563892EAC4DD80062315A /* Assets.xcassets */; };
+		E885638F2EAC4DD80062315A /* DiceDuelStarterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E885638B2EAC4DD80062315A /* DiceDuelStarterApp.swift */; };
+		E88563912EAC4E0E0062315A /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = E88563902EAC4E0E0062315A /* Models.swift */; };
+		E88563932EAC4E5A0062315A /* GameViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E88563922EAC4E5A0062315A /* GameViewModel.swift */; };
+		E88563952EAC4EEB0062315A /* StartGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E88563942EAC4EEB0062315A /* StartGameView.swift */; };
+		E88563972EAC59100062315A /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E88563962EAC59100062315A /* GameView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		E885637B2EAC4D3F0062315A /* DiceDuelStarter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DiceDuelStarter.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E88563892EAC4DD80062315A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E885638B2EAC4DD80062315A /* DiceDuelStarterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiceDuelStarterApp.swift; sourceTree = "<group>"; };
+		E88563902EAC4E0E0062315A /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		E88563922EAC4E5A0062315A /* GameViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewModel.swift; sourceTree = "<group>"; };
+		E88563942EAC4EEB0062315A /* StartGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartGameView.swift; sourceTree = "<group>"; };
+		E88563962EAC59100062315A /* GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		E885637D2EAC4D3F0062315A /* DiceDuelStarter */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = DiceDuelStarter;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		E88563782EAC4D3F0062315A /* Frameworks */ = {
@@ -32,7 +39,7 @@
 		E88563722EAC4D3F0062315A = {
 			isa = PBXGroup;
 			children = (
-				E885637D2EAC4D3F0062315A /* DiceDuelStarter */,
+				E885638C2EAC4DD80062315A /* DiceDuelStarter */,
 				E885637C2EAC4D3F0062315A /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +50,19 @@
 				E885637B2EAC4D3F0062315A /* DiceDuelStarter.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		E885638C2EAC4DD80062315A /* DiceDuelStarter */ = {
+			isa = PBXGroup;
+			children = (
+				E88563902EAC4E0E0062315A /* Models.swift */,
+				E885638B2EAC4DD80062315A /* DiceDuelStarterApp.swift */,
+				E88563922EAC4E5A0062315A /* GameViewModel.swift */,
+				E88563942EAC4EEB0062315A /* StartGameView.swift */,
+				E88563962EAC59100062315A /* GameView.swift */,
+				E88563892EAC4DD80062315A /* Assets.xcassets */,
+			);
+			path = DiceDuelStarter;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -59,9 +79,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				E885637D2EAC4D3F0062315A /* DiceDuelStarter */,
 			);
 			name = DiceDuelStarter;
 			packageProductDependencies = (
@@ -109,6 +126,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E885638D2EAC4DD80062315A /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +137,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E88563932EAC4E5A0062315A /* GameViewModel.swift in Sources */,
+				E88563912EAC4E0E0062315A /* Models.swift in Sources */,
+				E88563952EAC4EEB0062315A /* StartGameView.swift in Sources */,
+				E885638F2EAC4DD80062315A /* DiceDuelStarterApp.swift in Sources */,
+				E88563972EAC59100062315A /* GameView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
